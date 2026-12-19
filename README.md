@@ -47,7 +47,7 @@
   <tr>
     <td>
       <img height="180em"
-        src="https://github-stats-extended.vercel.app/api?username=vitoriameloo0&theme=dracula&hide_border=false&include_all_commits=true&count_private=false"/>
+        src="https://streak-stats.demolab.com?user=vitoriameloo0&theme=dracula&hide_border=false"/>
     </td>
     <td>
       <img height="180em"
@@ -55,6 +55,8 @@
     </td>
   </tr>
 </table>
+
+
 
 ## 📫 Contatos
 
